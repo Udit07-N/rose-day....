@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day ❤️</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f2f3f5, #fafafa);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .card {
+      background: linear-gradient(135deg, #fff0f3, #ffe5ec, #ffffff)
+      border-radius: 22px;
+      padding: 28px 22px;
+      box-shadow:
+        0 15px 40px rgba(230, 57, 70, 0.25),
+        0 0 50px rgba(255, 182, 193, 0.45);
+      text-align: center;
+      width: 90%;
+      max-width: 320px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:active {
+      transform: scale(0.97);
+    }
+
+    .first-screen img {
+      width: 180px;
+      animation: bounce 1.2s infinite;
+    }
+
+    .tap-text {
+      margin-top: 12px;
+      font-size: 20px;
+      font-weight: 600;
+      color: #e63946;
+    }
+
+    .surprise {
+      display: none;
+    }
+
+    .surprise img {
+      width: 220px;
+      border-radius: 16px;
+      margin-bottom: 12px;
+    }
+
+    .message {
+      font-family: 'Pacifico', cursive;
+      font-size: 26px;
+      color: #e63946;
+      margin-top: 10px;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card" onclick="showSurprise()">
+
+    <!-- First Screen -->
+    <div class="first-screen" id="firstScreen">
+      <img src="frog.png" alt="Tap on me cutie">
+      <div class="tap-text">Tap on me cutie 🌝</div>
+    </div>
+
+    <!-- Surprise Screen -->
+    <div class="surprise" id="surprise">
+      <img src="rose.png" alt="Rose Day">
+      <div class="message">Happy Rose Day Pukulu ❤️ 🧿</div>
+    </div>
+
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("firstScreen").style.display = "none";
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
